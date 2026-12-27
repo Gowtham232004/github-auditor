@@ -142,7 +142,7 @@ def root():
             "limit": config.RATE_LIMIT_PER_HOUR,
             "window": "1 hour"
         },
-        "github": "https://github.com/yourusername/github-auditor",
+        "github": "https://github.com/Gowtham232004/github-auditor",
         "documentation": "/docs"
     }
 
